@@ -1,0 +1,7 @@
+{
+    "swift.path": "/home/adhim/.local/share/swiftly/toolchains/6.2.1/usr/bin",
+    "terminal.integrated.env.linux": {
+        "PATH": "/home/adhim/.local/share/swiftly/toolchains/6.2.1/usr/bin:${env:PATH}",
+        "SWIFTLY_HOME_DIR": "/home/adhim/.local/share/swiftly"
+    }
+}
