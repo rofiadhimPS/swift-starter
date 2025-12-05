@@ -5,10 +5,11 @@ import ArgumentParser
 
 @main
 struct FigletTool: ParsableCommand {
-    static let configuration = CommandConfiguration(
-        commandName: "figlet-tool",
-        abstract: "A Swift command-line tool using Figlet"
-    )
+    // Optional: Customize the command configuration
+    // static let configuration = CommandConfiguration(
+    //     commandName: "figlet-tool",
+    //     abstract: "A Swift command-line tool using Figlet"
+    // )
     
     @Option(help: "Specify the input")
     var input: String
